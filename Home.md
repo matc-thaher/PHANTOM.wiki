@@ -60,10 +60,10 @@ c_B01 = Bullock01(M200c, z, cosmo);
 
 % --- WDM/FDM suppression factor ---
 T = suppression_factor(cosmo);
-` ``
+```
 
 → See **[Installation](Installation)** for full setup instructions.
----
+
 ***
 
 ## Installation
