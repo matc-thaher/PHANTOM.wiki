@@ -72,13 +72,13 @@ T = suppression_factor(cosmo);
 
 ```bash
 git clone https://github.com/matc-thaher/PHANTOM.git
-` ``
+```
 
 Then in MATLAB:
 
 ```matlab
 addpath(genpath('PHANTOM'))
-` ``
+```
 
 > **Tip:** To make this permanent across sessions, add the line above to your
 > [`startup.m`](https://www.mathworks.com/help/matlab/ref/startup.html) file.
@@ -94,7 +94,7 @@ addpath(genpath('PHANTOM'))
 ```matlab
 addons = matlab.addons.toolbox.installedToolboxes();
 disp({addons.Name})   % PHANTOM should appear in the list
-` ``
+```
 
 ### Verify Your Installation
 
@@ -104,7 +104,7 @@ Whichever option you used, confirm everything works:
 cosmo = cosmology();          % should run without errors
 c     = Diemer15(1e12, 0, cosmo);
 fprintf('Concentration: %.4f\n', c)
-` ``
+```
 
 If this prints a number without errors, PHANTOM is installed correctly.
 
@@ -127,7 +127,7 @@ If this prints a number without errors, PHANTOM is installed correctly.
 ```matlab
 cd PHANTOM/tests
 run_all_tests
-` ``
+```
 
 All tests use the MATLAB unit testing framework. Output shows pass/fail for each module.
 
@@ -167,7 +167,7 @@ https://doi.org/10.5281/zenodo.19700919
   doi       = {10.5281/zenodo.19700919},
   url       = {https://doi.org/10.5281/zenodo.19700919}
 }
-` ``
+```
 
 For the core-halo mass relation introduced in this package, also cite:
 
