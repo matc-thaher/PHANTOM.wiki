@@ -1,30 +1,30 @@
 Welcome to the PHANTOM wiki!
 
-
 # PHANTOM
+
 ### Profile and Halo Analysis for Numerous Theoretical Dark Matter Observables
 
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-blue.svg)](https://www.mathworks.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://zenodo.org/badge/1214330711.svg)](https://doi.org/10.5281/zenodo.19700919)
-[![GitHub Release](https://img.shields.io/github/v/release/matc-thaher/PHANTOM?label=Release&color=brightgreen)](https://github.com/matc-thaher/PHANTOM/releases/latest)
+[![GitHub Release](https://img.shields.io/github/v/release/matc-thaher/PHANTOM?label=Release\&color=brightgreen)](https://github.com/matc-thaher/PHANTOM/releases/latest)
 
----
+***
 
 PHANTOM is an open-source MATLAB toolbox for computing dark matter halo properties across multiple dark matter models. It provides a unified, modular interface for:
 
-- **Halo density profiles:** NFW and Einasto profiles, enclosed mass, and gravitational potential
-- **Concentration–mass relations:** Bullock et al. (2001), Diemer & Kravtsov (2015), Klypin et al. (2016), and more
-- **Suppression factors:** Transfer functions for WDM and FDM relative to CDM
-- **FDM soliton core physics:** Soliton density profile and three core-halo mass relations:
-  - Schive et al. (2014)
-  - Mocz et al. (2017)
-  - Thaher et al. (in prep.)
-- **Cosmological utilities:** Critical density, overdensity radii (R200, Rvir), mean density
+*   **Halo density profiles:** NFW and Einasto profiles, enclosed mass, and gravitational potential
+*   **Concentration–mass relations:** Bullock et al. (2001), Diemer & Kravtsov (2015), Klypin et al. (2016), and more
+*   **Suppression factors:** Transfer functions for WDM and FDM relative to CDM
+*   **FDM soliton core physics:** Soliton density profile and three core-halo mass relations:
+    *   Schive et al. (2014)
+    *   Mocz et al. (2017)
+    *   Thaher et al. (in prep.)
+*   **Cosmological utilities:** Critical density, overdensity radii (R200, Rvir), mean density
 
 PHANTOM is developed and maintained by **Mohammad Abu Thaher Chowdhury**.
 
----
+***
 
 ## Requirements
 
@@ -34,7 +34,7 @@ PHANTOM is developed and maintained by **Mohammad Abu Thaher Chowdhury**.
 | Toolboxes | None required |
 | GNU Octave | Core functions compatible (see [Octave Compatibility](Octave-Compatibility)) |
 
----
+***
 
 ## Quick Start
 
@@ -86,10 +86,10 @@ addpath(genpath('PHANTOM'))
 
 ### Option 2: Install via `.mltbx` *(recommended for users)*
 
-1. Download [`PHANTOM.mltbx`](https://github.com/matc-thaher/PHANTOM/releases/download/V1.0/PHANTOM.mltbx)
-   from the [Releases page](https://github.com/matc-thaher/PHANTOM/releases/latest)
-2. Double-click the file — MATLAB will install it automatically
-3. Verify installation in MATLAB:
+1.  Download [`PHANTOM.mltbx`](https://github.com/matc-thaher/PHANTOM/releases/download/V1.0/PHANTOM.mltbx)
+    from the [Releases page](https://github.com/matc-thaher/PHANTOM/releases/latest)
+2.  Double-click the file — MATLAB will install it automatically
+3.  Verify installation in MATLAB:
 
 ```matlab
 addons = matlab.addons.toolbox.installedToolboxes();
@@ -131,7 +131,7 @@ run_all_tests
 
 All tests use the MATLAB unit testing framework. Output shows pass/fail for each module.
 
----
+***
 
 ## Documentation Pages
 
@@ -147,7 +147,7 @@ All tests use the MATLAB unit testing framework. Output shows pass/fail for each
 
 > 📌 This wiki is actively being built. Pages are added incrementally — check back for updates.
 
----
+***
 
 ## Citation
 
@@ -171,18 +171,18 @@ https://doi.org/10.5281/zenodo.19700919
 
 For the core-halo mass relation introduced in this package, also cite:
 
-> Chowdhury, Mohammad Abu Thaher et al. (in prep.). *[Core-halo mass relation paper title]*.
+> Chowdhury, Mohammad Abu Thaher et al. (in prep.). *\[Core-halo mass relation paper title]*.
 
 ***
 
 ## Related Papers Implemented
 
-- Schive, H.-Y., Chiueh, T., & Broadhurst, T. (2014). Cosmic structure as the quantum interference of a coherent dark wave. *Nature Physics*, 10, 496–499.
-- Mocz, P. et al. (2017). Galaxy formation with BECDM. *MNRAS*, 471, 4559–4570.
-- Navarro, J. F., Frenk, C. S., & White, S. D. M. (1997). A universal density profile from hierarchical clustering. *ApJ*, 490, 493.
-- Diemer, B. & Kravtsov, A. V. (2015). A universal model for halo concentrations. *ApJ*, 799, 108.
-- Bullock, J. S. et al. (2001). Profiles of dark haloes. *MNRAS*, 321, 559–575.
-- Klypin, A. et al. (2016). MultiDark simulations. *MNRAS*, 457, 4340–4359.
+*   Schive, H.-Y., Chiueh, T., & Broadhurst, T. (2014). Cosmic structure as the quantum interference of a coherent dark wave. *Nature Physics*, 10, 496–499.
+*   Mocz, P. et al. (2017). Galaxy formation with BECDM. *MNRAS*, 471, 4559–4570.
+*   Navarro, J. F., Frenk, C. S., & White, S. D. M. (1997). A universal density profile from hierarchical clustering. *ApJ*, 490, 493.
+*   Diemer, B. & Kravtsov, A. V. (2015). A universal model for halo concentrations. *ApJ*, 799, 108.
+*   Bullock, J. S. et al. (2001). Profiles of dark haloes. *MNRAS*, 321, 559–575.
+*   Klypin, A. et al. (2016). MultiDark simulations. *MNRAS*, 457, 4340–4359.
 
 ***
 
@@ -195,7 +195,8 @@ Found a bug or want to request a feature?
 ***
 
 *MIT License — see [LICENSE](https://github.com/matc-thaher/PHANTOM/blob/main/LICENSE)*
-```
+
+````
 
 ---
 
@@ -205,3 +206,4 @@ Found a bug or want to request a feature?
 3. Paste the entire block above and save
 
 > ⚠️ Note: The closing triple-backticks in the code blocks above have a stray space (` `` `) to avoid breaking the outer markdown fence here — remove that space so they render as ` ``` ` in your actual wiki file.
+````
