@@ -63,7 +63,7 @@ T = suppression_factor(cosmo);
 ` ``
 
 → See **[Installation](Installation)** for full setup instructions.
-
+---
 ***
 
 ## Installation
