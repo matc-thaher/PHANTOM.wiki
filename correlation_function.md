@@ -1,6 +1,6 @@
 # Correlation Function
 
-The two-point matter correlation function (\xi(R, z)) is the Fourier transform of the matter power spectrum. PHANTOM provides two implementations: a direct numerical integration and an FFTLog-based fast transform.
+The two-point matter correlation function $(\xi(R, z))$ is the Fourier transform of the matter power spectrum. PHANTOM provides two implementations: a direct numerical integration and an FFTLog-based fast transform.
 
 ***
 
@@ -39,7 +39,7 @@ where $j\_0(x) = \sin(x)/x$ is the zeroth-order spherical Bessel function. Numer
 
 **File:** `correlation_function_fftlog.m`
 
-Computes (\xi(R, z)) using the FFTLog algorithm (Hamilton 2000). FFTLog exploits the fact that the integral is a Hankel transform and evaluates it in (\mathcal{O}(N \log N)) via:
+Computes $(\xi(R, z))$ using the FFTLog algorithm (Hamilton 2000). FFTLog exploits the fact that the integral is a Hankel transform and evaluates it in $(\mathcal{O}(N \log N))$ via:
 
 $$
 \xi(R) = \int\_0^\infty P(k) j\_0(kR) k^2 \mathrm{d}k
@@ -53,7 +53,7 @@ The FFTLog machinery is implemented in three supporting files:
 | `fftlog_krgood.m` | Selects optimal kr pivot to minimize aliasing |
 | `fftlog_modes.m` | Computes the FFTLog mode coefficients |
 
-Use FFTLog when evaluating (\xi(R)) on a dense grid of R values, as it is substantially faster than the direct integral for large arrays.
+Use FFTLog when evaluating $(\xi(R))$ on a dense grid of R values, as it is substantially faster than the direct integral for large arrays.
 
 ***
 
