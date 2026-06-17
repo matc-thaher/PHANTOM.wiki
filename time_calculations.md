@@ -88,6 +88,6 @@ The `E(z)` function used in the integral correctly incorporates any dark energy 
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [distances.md](distances)
-*   [growth\_factor.md](growth_factor)
+*   [Cosmology](cosmology)
+*   [Distances](distances)
+*   [Growth factor](growth_factor)
