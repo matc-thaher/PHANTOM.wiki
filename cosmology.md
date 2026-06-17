@@ -170,7 +170,7 @@ After construction, the `cosmo` struct carries the following callable handles. A
 | `cosmo.lookbackTime(z)` | Lookback time to z \[Gyr] |
 | `cosmo.time(z)` | Struct with `.age_Gyr`, `.lookback_Gyr`, `.t0_Gyr` |
 
-See [time\_calculations.md](time_calculations) and [distances.md](distances) for full documentation.
+See [time calculations](time_calculations) and [distances.md](distances) for full documentation.
 
 ### Collapse and Peak Height
 
@@ -182,8 +182,8 @@ See [time\_calculations.md](time_calculations) and [distances.md](distances) for
 
 ## Related Pages
 
-*   [transfer\_functions.md](transfer_functions)
-*   [variance.md](variance)
+*   [Transfer function](transfer_functions)
+*   [Variance](variance)
 *   [growth\_factor.md](growth_factor)
 *   [time\_calculations.md](time_calculations)
 *   [distances.md](distances)
