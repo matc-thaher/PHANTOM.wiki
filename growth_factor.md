@@ -142,6 +142,6 @@ D_z1 = cosmo.D(1.0);
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [variance.md](variance)
-*   [time\_calculations.md](time_calculations)
+*   [Cosmology](cosmology)
+*   [Variance](variance)
+*   [Time calculations](time_calculations)
