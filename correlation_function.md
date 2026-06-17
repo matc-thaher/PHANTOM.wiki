@@ -75,5 +75,5 @@ xi_fast = cosmo.correlationFunction(R, 0);
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [variance.md](variance)
+*   [Cosmology](cosmology)
+*   [Variance](variance)
