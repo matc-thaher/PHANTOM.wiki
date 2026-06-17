@@ -163,7 +163,7 @@ nu = cosmo.delta_c(1.0) ./ sM;
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [transfer\_functions.md](transfer_functions)
-*   [growth\_factor.md](growth_factor)
-*   [collapse\_and\_thresholds.md](collapse_and_thresholds)
+*   [Cosmology](cosmology)
+*   [Transfer functions](transfer_functions)
+*   [Growth factor](growth_factor)
+*   [Collapse and thresholds.md](collapse_and_thresholds)
