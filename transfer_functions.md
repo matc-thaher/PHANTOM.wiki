@@ -250,6 +250,6 @@ Loads a precomputed matter power spectrum from an AxionCAMB `.dat` output file (
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [variance.md](variance)
-*   [growth\_factor.md](growth_factor)
+*   [Cosmology](cosmology)
+*   [Variance](variance)
+*   [Growth factor](growth_factor)
