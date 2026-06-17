@@ -25,13 +25,13 @@ After `cosmology()`, the handle `cosmo.correlationFunction(R, z)` wraps this fun
 
 **File:** `correlation_function_integral.m`
 
-Computes (\xi(R, z)) by direct integration:
+Computes $(\xi(R, z))$ by direct integration:
 
-\[
-\xi(R, z) = \frac{1}{2\pi^2} \int\_0^\infty P(k, z), j\_0(kR), k^2,\mathrm{d}k
-]
+$$
+\xi(R, z) = \frac{1}{2\pi^2} \int\_0^\infty P(k, z) j\_0(kR) k^2 \mathrm{d}k
+$$
 
-where (j\_0(x) = \sin(x)/x) is the zeroth-order spherical Bessel function. Numerical integration is performed with MATLAB's `integral`.
+where $j\_0(x) = \sin(x)/x$ is the zeroth-order spherical Bessel function. Numerical integration is performed with MATLAB's `integral`.
 
 ***
 
@@ -41,9 +41,9 @@ where (j\_0(x) = \sin(x)/x) is the zeroth-order spherical Bessel function. Numer
 
 Computes (\xi(R, z)) using the FFTLog algorithm (Hamilton 2000). FFTLog exploits the fact that the integral is a Hankel transform and evaluates it in (\mathcal{O}(N \log N)) via:
 
-\[
-\xi(R) = \int\_0^\infty P(k), j\_0(kR), k^2, \mathrm{d}k
-]
+$$
+\xi(R) = \int\_0^\infty P(k) j\_0(kR) k^2 \mathrm{d}k
+$$
 
 The FFTLog machinery is implemented in three supporting files:
 
