@@ -170,6 +170,6 @@ Used directly in Press-Schechter and Sheth-Tormen mass function calculations.
 
 ## Related Pages
 
-*   [cosmology.md](cosmology)
-*   [variance.md](variance)
-*   [transfer\_functions.md](transfer_functions)
+*   [Cosmology](cosmology)
+*   [Variance](variance)
+*   [Transfer functions](transfer_functions)
