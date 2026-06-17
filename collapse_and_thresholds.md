@@ -12,9 +12,9 @@ Returns the linear collapse overdensity (\delta\_c) for spherical collapse.
 
 In an Einstein-de Sitter universe the exact value is:
 
-\[
+'''math
 \delta\_c^\mathrm{EdS} = \frac{3}{5}\left(\frac{3\pi}{2}\right)^{2/3} \approx 1.6865
-]
+'''
 
 For realistic flat ΛCDM cosmologies the correction is less than 3%. When `corrections = true`, the Kitayama & Suto (1996), Eq. A6 fitting formula is applied:
 
