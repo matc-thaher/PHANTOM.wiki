@@ -70,10 +70,10 @@ W = variance_window(kR, filter_name, filter_params)
 
 | Filter | (W(kR)) | Reference |
 |---|---|---|
-| `tophat` | $(\frac{3\[\sin(kR) - kR\cos(kR)]}{(kR)^3})$ | Standard |
-| `gaussian` | $(\exp\[-(kR)^2/2])$ | Standard |
-| `sharpk` | $(\Theta(1 - kR))$ (Heaviside step) | Bond (1991), Diemer (2018) |
-| `smoothk` | $(\[1 + (kR)^\beta]^{-1})$ | Leo et al. (2018), JCAP 2018 |
+| `tophat` | $\frac{3\[\sin(kR) - kR\cos(kR)]}{(kR)^3}$ | Standard |
+| `gaussian` | $\exp\[-(kR)^2/2]$ | Standard |
+| `sharpk` | $\Theta(1 - kR)$ (Heaviside step) | Bond (1991), Diemer (2018) |
+| `smoothk` | $\[1 + (kR)^\beta]^{-1}$ | Leo et al. (2018), JCAP 2018 |
 | `vsmk` | Variable-slope smooth-k (see below) | Ruderman et al. (2026) |
 
 ### Variable Smooth-k (vsmk)
