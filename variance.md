@@ -36,7 +36,7 @@ After `cosmology()` is called, the handle `cosmo.sigmaR(R, z)` wraps this functi
 Evaluates the variance integral for an arbitrary power spectrum handle:
 
 $$
-\sigma^2(R, z) = \frac{D(z)^2}{D(0)^2} \frac{1}{2\pi^2} \int\_0^\infty P\_0(k), W^2(kR), k^3 , \mathrm{d}\ln k
+\sigma^2(R, z) = \frac{D(z)^2}{D(0)^2} \frac{1}{2\pi^2} \int\_0^\infty P\_0(k) W^2(kR) k^3 \mathrm{d}\ln k
 $$
 
 where (W(kR)) is the Fourier-space window function corresponding to the chosen filter.
@@ -70,10 +70,10 @@ W = variance_window(kR, filter_name, filter_params)
 
 | Filter | (W(kR)) | Reference |
 |---|---|---|
-| `tophat` | (\frac{3\[\sin(kR) - kR\cos(kR)]}{(kR)^3}) | Standard |
-| `gaussian` | (\exp\[-(kR)^2/2]) | Standard |
-| `sharpk` | (\Theta(1 - kR)) (Heaviside step) | Bond (1991), Diemer (2018) |
-| `smoothk` | (\[1 + (kR)^\beta]^{-1}) | Leo et al. (2018), JCAP 2018 |
+| `tophat` | $(\frac{3\[\sin(kR) - kR\cos(kR)]}{(kR)^3})$ | Standard |
+| `gaussian` | $(\exp\[-(kR)^2/2])$ | Standard |
+| `sharpk` | $(\Theta(1 - kR))$ (Heaviside step) | Bond (1991), Diemer (2018) |
+| `smoothk` | $(\[1 + (kR)^\beta]^{-1})$ | Leo et al. (2018), JCAP 2018 |
 | `vsmk` | Variable-slope smooth-k (see below) | Ruderman et al. (2026) |
 
 ### Variable Smooth-k (vsmk)
@@ -100,7 +100,7 @@ These can be overridden by passing a `filter_params` struct.
 The calibration constant `cosmo.filter_c` enters **only** the mass-radius relation, not the window function itself:
 
 $$
-M = \frac{4\pi}{3},\rho\_m,(c,R)^3 \implies R = \frac{1}{c}\left(\frac{3M}{4\pi,\rho\_m}\right)^{1/3}
+M = \frac{4\pi}{3}\rho\_m(c,R)^3 \implies R = \frac{1}{c}\left(\frac{3M}{4\pi\rho\_m}\right)^{1/3}
 $$
 
 Recommended values from the literature:
