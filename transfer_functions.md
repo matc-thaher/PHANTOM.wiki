@@ -4,9 +4,9 @@ PHANTOM supports multiple linear matter transfer function models, all resolved t
 
 The linear matter power spectrum at z=0 is then constructed as:
 
-\[
+$$
 P\_0(k) = A , k^{n\_s} , T(k)^2
-]
+$$
 
 where A is fixed by normalizing to `cosmo.sigma8` via `normalize_A_to_sigma8.m`. For `camb` and `axioncamb` models, `Pk0` is set directly from the tabulated spectrum without this renormalization step.
 
@@ -21,13 +21,13 @@ Implements the zero-baryon (no-wiggle) fitting formula from Eisenstein & Hu (199
 
 **Physics:** The effective shape parameter (\Gamma\_\mathrm{eff}) absorbs the baryon suppression into a smooth correction:
 
-\[
+$$
 \Gamma\_\mathrm{eff} = \Omega\_m h \left\[ \alpha\_\Gamma + \frac{1 - \alpha\_\Gamma}{1 + (0.43, k, h, s)^4} \right]
-]
+$$
 
-\[
+$$
 T\_0(k) = \frac{L\_0}{L\_0 + C\_0 , q^2}, \quad q = \frac{k ,\theta^2}{\Gamma\_\mathrm{eff}}
-]
+$$
 
 where (\theta = T\_\mathrm{CMB}/2.7), (s) is the sound horizon, and (\alpha\_\Gamma) is a baryon correction factor.
 
@@ -49,9 +49,9 @@ T = cosmo.T(k);
 
 Implements the full baryon transfer function from Eisenstein & Hu (1998), including baryon acoustic oscillations (BAO) and Silk damping. It separates CDM and baryon contributions:
 
-\[
+$$
 T(k) = f\_b , T\_b(k) + f\_c , T\_c(k)
-]
+$$
 
 where (f\_b = \Omega\_b / \Omega\_m) and (f\_c = 1 - f\_b).
 
@@ -82,13 +82,13 @@ cosmo = cosmology('Planck18', cosmo);
 
 Implements the BBKS transfer function with the Sugiyama (1995) baryon correction to the shape parameter:
 
-\[
+$$
 \Gamma = \Omega\_m , h , \exp!\left\[-\Omega\_b \left(1 + \frac{\sqrt{2h}}{\Omega\_m}\right)\right]
-]
+$$
 
-\[
+$$
 T(k) = \frac{\ln(1 + 2.34,q)}{2.34,q} \left\[1 + 3.89,q + (16.1,q)^2 + (5.46,q)^3 + (6.71,q)^4\right]^{-1/4}
-]
+$$
 
 where (q = (T\_\mathrm{CMB}/2.7)^2 , k / \Gamma).
 
@@ -107,25 +107,25 @@ Returns the WDM suppression transfer function (T\_\mathrm{WDM}(k)) such that (P\
 
 From Viel et al. (2005), Phys. Rev. D 71, 063534, Eqs. 6–7:
 
-\[
+$$
 T\_\mathrm{WDM}(k) = \left\[1 + (\alpha k)^{2\mu}\right]^{-5/\mu}, \quad \mu = 1.12
-]
+$$
 
-\[
+$$
 \alpha = 0.049 \left(\frac{m\_\mathrm{WDM}}{\mathrm{keV}}\right)^{-1.11} \left(\frac{\Omega\_m}{0.25}\right)^{0.11} \left(\frac{h}{0.7}\right)^{1.22} ; \[h^{-1},\mathrm{Mpc}]
-]
+$$
 
 ### Bode+2001 (`'bode'`)
 
 From Bode, Ostriker & Turok (2001), ApJ 556, 93, Eq. 16:
 
-\[
+$$
 T\_\mathrm{WDM}(k) = \left\[1 + (\alpha k)^{2\nu}\right]^{-5/\nu}
-]
+$$
 
-\[
+$$
 \alpha = 0.048 \left(\frac{\Omega\_m}{0.4}\right)^{0.15} \left(\frac{h}{0.65}\right)^{1.3} \left(\frac{\mathrm{keV}}{m\_\mathrm{WDM}}\right)^{1.15} \left(\frac{1.5}{g\_\mathrm{eff}}\right)^{0.29}
-]
+$$
 
 The shape parameter (\nu) and effective degrees of freedom (g\_\mathrm{eff}) can be set via name-value pairs. Defaults: `nu = 1.2`, `g_eff = 1.5`.
 
@@ -148,13 +148,13 @@ cosmo = cosmology('Planck18', cosmo);
 
 Implements the FDM transfer function from Schive (2025, Living Reviews in Comp. Astrophysics), Eqs. 19–20, based on the original fitting formula by Hu et al. (2000):
 
-\[
+$$
 T\_\mathrm{FDM}(k) = \frac{\cos(x^3)}{1 + x^8}, \quad x = \frac{1.61, m\_{22}^{1/18}, k}{k\_{J,\mathrm{eq}}}
-]
+$$
 
-\[
+$$
 k\_{J,\mathrm{eq}} = 9, m\_{22}^{1/2} \quad \[\mathrm{Mpc}^{-1}]
-]
+$$
 
 where (m\_{22} = m\_a / (10^{-22},\mathrm{eV})). Note that `k` here is in Mpc(^{-1}) (not h/Mpc).
 
@@ -179,9 +179,9 @@ cosmo = cosmology('Planck18', cosmo);
 
 Combines a base CDM transfer function and a suppression factor:
 
-\[
+$$
 T\_\mathrm{tot}(k) = T\_\mathrm{supp}(k) \cdot T\_\mathrm{base}(k)
-]
+$$
 
 Used internally by `attach_linear_components` for all beyond-CDM models (`viel05`, `bode01`, `schive25`). Not called directly by the user.
 
