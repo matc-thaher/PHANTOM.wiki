@@ -35,9 +35,9 @@ After `cosmology()` is called, the handle `cosmo.sigmaR(R, z)` wraps this functi
 
 Evaluates the variance integral for an arbitrary power spectrum handle:
 
-\[
+$$
 \sigma^2(R, z) = \frac{D(z)^2}{D(0)^2} \frac{1}{2\pi^2} \int\_0^\infty P\_0(k), W^2(kR), k^3 , \mathrm{d}\ln k
-]
+$$
 
 where (W(kR)) is the Fourier-space window function corresponding to the chosen filter.
 
@@ -80,9 +80,9 @@ W = variance_window(kR, filter_name, filter_params)
 
 The `vsmk` filter from Ruderman et al. (2026) uses a variable slope that transitions between (\beta\_1) (small k) and (\beta\_2) (large k):
 
-\[
+$$
 W\_\mathrm{vsmk}(kR) = \left\[1 + (kR)^{\beta(kR)}\right]^{-1}
-]
+$$
 
 where the local slope (\beta(kR)) transitions smoothly near (kR = \mu). Default parameters calibrated for FDM:
 
@@ -99,9 +99,9 @@ These can be overridden by passing a `filter_params` struct.
 
 The calibration constant `cosmo.filter_c` enters **only** the mass-radius relation, not the window function itself:
 
-\[
+$$
 M = \frac{4\pi}{3},\rho\_m,(c,R)^3 \implies R = \frac{1}{c}\left(\frac{3M}{4\pi,\rho\_m}\right)^{1/3}
-]
+$$
 
 Recommended values from the literature:
 
@@ -121,9 +121,9 @@ Recommended values from the literature:
 
 Computes the amplitude A such that (\sigma(8,h^{-1},\mathrm{Mpc},,0) = \sigma\_8):
 
-\[
+$$
 A = \left(\frac{\sigma\_8}{\sigma\_\mathrm{unit}(R=8)}\right)^2
-]
+$$
 
 where (\sigma\_\mathrm{unit}^2) is computed from the unnormalized power spectrum (P\_\mathrm{unnorm}(k) = k^{n\_s} T(k)^2).
 
