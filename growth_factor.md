@@ -12,13 +12,13 @@ All growth factors are normalized so that (D(0) = 1).
 
 Implements the analytic approximation from Eisenstein & Hu (1998), Appendix. Valid for flat ΛCDM without radiation. This is the default used by `attach_linear_components` unless the cosmology requires an extended treatment.
 
-\[
+$$
 D(z) = \frac{a , g(a)}{g(1)}, \quad a = \frac{1}{1+z}
-]
+$$
 
-\[
+$$
 g(a) = \frac{5,\Omega\_m(a)}{2}\left\[\Omega\_m(a)^{4/7} - \Omega\_\Lambda(a) + \left(1 + \frac{\Omega\_m(a)}{2}\right)\left(1 + \frac{\Omega\_\Lambda(a)}{70}\right)\right]^{-1}
-]
+$$
 
 where (\Omega\_m(a)) and (\Omega\_\Lambda(a)) are the scale-factor-dependent matter and dark-energy fractions.
 
@@ -55,9 +55,9 @@ The conditions check for `cosmo.relspecies`, `cosmo.flat`, and `cosmo.de_model` 
 
 Computes the growth factor via the Heath (1977)/Peebles (1980) integral, valid for non-flat cosmologies without radiation:
 
-\[
+$$
 D(z) \propto E(z) \int\_z^\infty \frac{1+z'}{E(z')^3},\mathrm{d}z'
-]
+$$
 
 Normalized to (D(0) = 1) by dividing by the (z=0) value. Numerical integration is performed with MATLAB's `integral` at `RelTol = 1e-4`.
 
@@ -79,9 +79,9 @@ Handles cosmologies with relativistic species (`cosmo.relspecies = true`). Uses 
 
 The Gnedin approximation:
 
-\[
+$$
 D\_g(a) = a + \frac{2}{3}a\_\mathrm{eq} + \frac{a\_\mathrm{eq}}{2\ln 2 - 3} \cdot \left\[2\sqrt{1+x} + \left(\frac{2}{3}+x\right)\ln\frac{\sqrt{1+x}-1}{\sqrt{1+x}+1}\right]
-]
+$$
 
 where (x = a/a\_\mathrm{eq}) and (a\_\mathrm{eq} = \Omega\_r/\Omega\_m).
 
@@ -97,9 +97,9 @@ D = growth_with_radiation(z, cosmo)
 
 Solves the Linder & Jenkins (2003), Eq. 11 ODE for (G = D/a), valid for arbitrary dark energy with equation of state (w(a) = w\_0 + w\_a(1-a)) (CPL parametrization):
 
-\[
+$$
 G'' + \left(\frac{3.5 - 1.5,w/(1+X)}{a}\right) G' + \frac{1.5(1-w)}{(1+X),a^2} G = 0
-]
+$$
 
 where (X(a) = \Omega\_m a^{-3} / \rho\_\mathrm{DE}(a)) is the matter-to-dark-energy ratio.
 
