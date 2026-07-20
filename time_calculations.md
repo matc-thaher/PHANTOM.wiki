@@ -24,22 +24,23 @@ out = z_to_time_gyr(z, cosmo)
 
 **Integral evaluated:**
 
-$$
-t\_L(z) = \frac{1}{H\_0} \int\_0^z \frac{\mathrm{d}z'}{(1+z')E(z')}
-$$
+\[
+t\_L(z) = \frac{1}{H\_0} \int\_0^z \frac{\mathrm{d}z'}{(1+z'),E(z')}
+]
 
-$$
-t\_0 = \frac{1}{H\_0} \int\_0^{z\_\mathrm{max}} \frac{\mathrm{d}z'}{(1+z')E(z')}
-$$
+\[
+t\_0 = \frac{1}{H\_0} \int\_0^{z\_\mathrm{max}} \frac{\mathrm{d}z'}{(1+z'),E(z')}
+]
 
-$$
+\[
 t\_\mathrm{age}(z) = t\_0 - t\_L(z)
-$$
+]
+
 where (E(z) = H(z)/H\_0) is the dimensionless Hubble rate from `cosmo.E`.
 
 **Unit conversions:**
 
-*   (H\_0) is converted to SI: (H\_0 \[\mathrm{s}^{-1}] = H\_0 \[\mathrm{km/s/Mpc}] / (3.086\times10^{19} \mathrm{km/Mpc}))
+*   (H\_0) is converted to SI: (H\_0,\[\mathrm{s}^{-1}] = H\_0,\[\mathrm{km/s/Mpc}] / (3.086\times10^{19},\mathrm{km/Mpc}))
 *   Result divided by `sec_per_Gyr = 365.25 × 24 × 3600 × 10⁹`
 
 The integration runs from 0 to z for the lookback time and from 0 to `cosmo.zmax` (default: 10⁴) for the total age. MATLAB's `integral` is used with default tolerances.
@@ -87,6 +88,6 @@ The `E(z)` function used in the integral correctly incorporates any dark energy 
 
 ## Related Pages
 
-*   [Cosmology](cosmology)
-*   [Distances](distances)
-*   [Growth factor](growth_factor)
+*   [cosmology.md](cosmology)
+*   [distances.md](distances)
+*   [growth\_factor.md](growth_factor)

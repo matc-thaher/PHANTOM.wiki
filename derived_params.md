@@ -143,7 +143,7 @@ All in units of \[M☉ h² Mpc⁻³] (same as `rho_crit0`):
 
 ## Related Pages
 
-*   [Cosmology](cosmology)
-*   [Time calculations](time_calculations)
-*   [Distances](distances)
-*   [Growth factor](growth_factor)
+*   [cosmology.md](cosmology)
+*   [time\_calculations.md](time_calculations)
+*   [distances.md](distances)
+*   [growth\_factor.md](growth_factor)

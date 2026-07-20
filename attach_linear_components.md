@@ -25,7 +25,7 @@ Selects between the standard flat-ΛCDM approximation and the extended solver ba
 
 Assigned as: `cosmo.D = @(z) growth_factor_D(z, cosmo)`
 
-See [growth factor](growth_factor) for full documentation.
+See [growth\_factor.md](growth_factor) for full documentation.
 
 ### 2. Transfer Function
 
@@ -46,7 +46,7 @@ For WDM and FDM models, the base CDM transfer can be changed via `cosmo.viel05_b
 
 For `camb`, CAMB optional parameters are validated here (`python_exe`, `camb_minkh`, `camb_maxkh`, `camb_npoints`).
 
-See [transfer functions](transfer_functions) for details.
+See [transfer\_functions.md](transfer_functions) for details.
 
 ### 3. Variance Filter
 
@@ -93,7 +93,7 @@ cosmo.correlationFunction = @(R, z, varargin) correlation_function(R, z, cosmo, 
 
 ## Related Pages
 
-*   [Cosmology](cosmology)
-*   [Transfer functions](transfer_functions)
-*   [Growth factor](growth_factor)
-*   [Variance](variance)
+*   [cosmology.md](cosmology)
+*   [transfer\_functions.md](transfer_functions)
+*   [growth\_factor.md](growth_factor)
+*   [variance.md](variance)

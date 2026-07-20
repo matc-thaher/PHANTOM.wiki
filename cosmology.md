@@ -76,7 +76,7 @@ The field `cosmo.transfer_model` controls which transfer function is assigned to
 | `'camb'` | Interpolated table from `camb_power` | `cosmo.python_exe`, `cosmo.camb_transfer_file` |
 | `'axioncamb'` | Interpolated table from `.dat` file | `cosmo.axioncamb_file` |
 
-See [Transfer functions](transfer_functions) for full documentation of each model.
+See [transfer\_functions.md](transfer_functions) for full documentation of each model.
 
 For WDM models (`viel05`, `bode01`), a base CDM transfer function is applied first. This base can be set via `cosmo.viel05_base` or `cosmo.bode01_base` (options: `'eh98'`, `'eh98_full'`, `'sugiyama95'`; default `'eh98'`). Similarly, `cosmo.schive25_base` controls the CDM baseline for `schive25`.
 
@@ -88,7 +88,7 @@ Supported filters: `'tophat'`, `'gaussian'`, `'sharpk'`, `'smoothk'`, `'vsmk'`.
 
 For non-tophat filters, the mass-radius relation becomes (M = (4\pi/3),\rho\_m,(c R)^3) where the calibration constant `cosmo.filter_c` encodes the effective filter volume (default `c = 1`; typical values: 2.5–2.7 for sharp-k, 3.6 for vsmk).
 
-See [Variance](variance) for details.
+See [variance.md](variance) for details.
 
 ## Execution Sequence
 
@@ -170,7 +170,7 @@ After construction, the `cosmo` struct carries the following callable handles. A
 | `cosmo.lookbackTime(z)` | Lookback time to z \[Gyr] |
 | `cosmo.time(z)` | Struct with `.age_Gyr`, `.lookback_Gyr`, `.t0_Gyr` |
 
-See [time calculations](time_calculations) and [distances.md](distances) for full documentation.
+See [time\_calculations.md](time_calculations) and [distances.md](distances) for full documentation.
 
 ### Collapse and Peak Height
 
@@ -182,9 +182,9 @@ See [time calculations](time_calculations) and [distances.md](distances) for ful
 
 ## Related Pages
 
-*   [Transfer function](transfer_functions)
-*   [Variance](variance)
-*   [Growth factor](growth_factor)
-*   [Time calculations](time_calculations)
-*   [Distances](distances)
-*   [Collapse and thresholds](collapse_and_thresholds)
+*   [transfer\_functions.md](transfer_functions)
+*   [variance.md](variance)
+*   [growth\_factor.md](growth_factor)
+*   [time\_calculations.md](time_calculations)
+*   [distances.md](distances)
+*   [collapse\_and\_thresholds.md](collapse_and_thresholds)
